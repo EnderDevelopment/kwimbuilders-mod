@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "medieval_structure_placer",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "builder_tool": {
+      "textures": "textures/items/builder_tool"
+    }
+  }
+}

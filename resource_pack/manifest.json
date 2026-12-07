@@ -1,0 +1,11 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Medieval Structure Placer Resources",
+    "description": "Textures for the Medieval Builder's Tool.",
+    "uuid": "1a0c5f5f-0d4a-4df9-97d3-7a0d2d3b8c44",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [{ "type": "resources", "uuid": "2f3f6d82-bb0f-4bd9-9cd6-5d1b8a7c0e55", "version": [1, 0, 0] }]
+}
